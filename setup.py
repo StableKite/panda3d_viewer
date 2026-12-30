@@ -39,7 +39,7 @@ setup(
     packages=find_packages(include=['panda3d_viewer', 'panda3d_viewer.*']),
     install_requires=[
         'numpy',
-        'panda3d @ git+https://github.com/StableKite/panda3d.git@codex/sbi-openssl4-20261117 ; '
+        'panda3d @ git+https://github.com/StableKite/panda3d.git@18fd32217c8a06c4dd6bdc6824576c1ec7e9e1e1 ; '
         'python_version == "3.15" and (sys_platform == "linux" or sys_platform == "win32")',
         'panda3d>=1.10; python_version != "3.15" or (sys_platform != "linux" and sys_platform != "win32")',
     ],
