@@ -39,7 +39,7 @@ setup(
     packages=find_packages(include=['panda3d_viewer', 'panda3d_viewer.*']),
     install_requires=[
         'numpy',
-        'panda3d @ git+https://github.com/StableKite/panda3d.git@18fd32217c8a06c4dd6bdc6824576c1ec7e9e1e1 ; '
+        'panda3d @ git+https://github.com/StableKite/panda3d.git@d06dad632a05a4f879ff9c9f0d2382aa5068f25d ; '
         'python_version == "3.15" and (sys_platform == "linux" or sys_platform == "win32")',
         'panda3d>=1.10; python_version != "3.15" or (sys_platform != "linux" and sys_platform != "win32")',
     ],
